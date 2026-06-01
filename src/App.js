@@ -117,7 +117,7 @@ function App() {
             onClick={HandleClickedLang}
             sx={{
               position: "absolute",
-              bottom: "190px",
+              bottom: "1px",
               left: "30px",
               bgcolor: "purple",
               color: "white",
