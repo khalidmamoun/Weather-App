@@ -24,6 +24,10 @@
   color: white;
 }
 
+body{
+  background: rgb(255, 255, 255);
+}
+
 .App-link {
   color: #61dafb;
 }
@@ -35,4 +39,25 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+@font-face {
+  font-family: IBM;
+  src: url(/src/fonts/Almarai-Bold.ttf);
+  weight: 500;
+}
+@font-face {
+  font-family: IBM;
+  src: url(/src/fonts/Almarai-ExtraBold.ttf);
+  weight: 600;
+}
+@font-face {
+  font-family: IBM;
+  src: url(/src/fonts/Almarai-Light.ttf);
+  weight: 400;
+}
+@font-face {
+  font-family: IBM;
+  src: url(/src/fonts/Almarai-Regular.ttf);
+  weight: 300;
 }
